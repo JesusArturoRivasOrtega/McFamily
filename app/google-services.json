@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1073645075701",
+    "project_id": "mccarefamily",
+    "storage_bucket": "mccarefamily.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1073645075701:android:62445ccedbf6cee24019bc",
+        "android_client_info": {
+          "package_name": "com.example.mcfamily"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXuZO2w-EZ-GK4LUEetB3MU4TaAcm8dUc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
